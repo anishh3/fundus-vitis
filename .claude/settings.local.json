@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json,sys; nb=json.load\\(sys.stdin\\); [print\\(f''''Cell {i}: {c[\"\"source\"\"][0][:100] if c[\"\"source\"\"] else \"\"\\(empty\\)\"\"}''''\\) for i,c in enumerate\\(nb[''''cells'''']\\)]\")",
+      "Bash(python:*)",
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(pip show:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
